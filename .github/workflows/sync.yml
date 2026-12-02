@@ -1,4 +1,4 @@
-name: Evolution-X_OTA
+name: OTA
 
 permissions:
   contents: write
