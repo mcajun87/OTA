@@ -38,10 +38,18 @@ jobs:
           fi
           before=$(git rev-parse HEAD)
           if ! git merge --no-edit "refs/remotes/upstream/$BRANCH"; then
-            echo "::error::merge conflict, nothing pushed"
-            git status --short | grep -E '^(UU|AA|DU|UD|AU|UA)' || true
-            git merge --abort 2>/dev/null || true
-            exit 1
+            for path in $(git diff --name-only --diff-filter=U); do
+              case "$path" in
+                builds/*|changelogs/*) git checkout --theirs -- "$path"; git add -- "$path";;
+              esac
+            done
+            if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+              echo "::error::merge conflict, nothing pushed"
+              git status --short | grep -E '^(UU|AA|DU|UD|AU|UA)' || true
+              git merge --abort 2>/dev/null || true
+              exit 1
+            fi
+            git commit --no-edit
           fi
           after=$(git rev-parse HEAD)
           if [ "$before" = "$after" ]; then
