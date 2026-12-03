@@ -1,0 +1,31 @@
+{
+  "response": [
+    {
+      "maintainer": "nhansp",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "Pixel 7",
+      "filename": "EvolutionX-17.0-20261128-panther-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/panther/17/EvolutionX-17.0-20261128-panther-12.4-Official.zip/download",
+      "timestamp": 1795873832,
+      "md5": "95a089ae05f286c44cfeac72d1bd33b8",
+      "sha256": "51772a8ab385be596aa332685e0c3e18987fa8462af0c6c8bc193d64b5fa661d",
+      "size": 3213504835,
+      "version": "12.4",
+      "buildtype": "userdebug",
+      "forum": "",
+      "firmware": "",
+      "paypal": "",
+      "github": "nhansp",
+      "initial_installation_images": [
+        "boot",
+        "dtbo",
+        "vendor_kernel_boot",
+        "vendor_boot"
+      ],
+      "extra_images": [
+        "init_boot"
+      ]
+    }
+  ]
+}

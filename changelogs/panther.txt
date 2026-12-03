@@ -1,0 +1,18 @@
+This is Android 17 with November 2026 security patches
+
+Notes:
+==============================
+- LineageOS-based source. Signed build.
+
+Known bugs:
+==============================
+- You tell me
+
+Device changes:
+==============================
+https://github.com/Evolution-X-Devices/device_google_pantah/tree/43ad9ae7b871468d24bebe76f2e4a4c2854c5b19
+https://github.com/Evolution-X-Devices/device_google_gs201/tree/cd56ca107e3683e25d3ebbd9874fa39c436a2e38
+
+Notable ROM changes:
+==============================
+https://github.com/Evolution-X/changelog/blob/cnb/changelogs/2026-11-28.txt

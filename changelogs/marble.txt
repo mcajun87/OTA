@@ -1,117 +1,59 @@
-This is Android 17 QPR0 with October 2026 security patches
+This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
 
 Notes:
 ==============================
-- Firmware is now pre-included.
-- Use OFRP-R11.1_7-Beta-marble.zip as recovery.
+- Final stock global firmware is pre-included. You may flash the final firmware for your device's variant/region.
+- First install of this update will replace your current recovery to stock evo recovery.
+- You may keep the new stock evo recovery or flash https://github.com/nekoshirro/android_device_xiaomi_marble-orangefox/releases/download/fox16-20261130-1209-a01ac3c/OrangeFox-R12.0_A16-5.10-6.6-Beta-marble.zip after the ROM.
 - Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
-- Visit our CDN (https://cdn.evolution-x.org/marble/17/ksu-next) for the latest KSU next root zip.
-- Includes POCO camera and Dolby Atmos.
+- KSU Next is pre-included. Install the latest KSU Next manager, or the official KernelSU, BakaSU or SukiSU manager.
+- Includes POCO camera and Dolby Atmos and Dolby Vision.
 - Credits to Arian16k, GR, Chaitanya, Adrianyyyy.
 
 Device changes:
 ==============================
-Configure powerkey input boost
-Drop mi_display device setup
-Enable digital dimming of the display composer
-Introduce double tap on fingerprint sensor gesture
-Load goodix_3626 module for Goodix fingerprint
-Set shipping API level to 33
-Setup DeviceAsWebcam
-keyhandler: Support fingerprint double tap with the screen off
-parts: Add fingerprint double tap gesture settings
-parts: Add screen off option to fingerprint gestures
-parts: Introduce Charge Boost
-parts: Introduce Performance Monitor
-parts: Introduce per-app aux camera access controls
-parts: add shared Material 3 Expressive UI layer
-parts: guard aux camera list against the property limit
-parts: keep default aux camera exclude list
-parts: move every screen to the shared Expressive UI
-parts: refactor aux camera control state handling
-sensor-notifier: Use display state sysfs nodes
-sepolicy: Allow Parts to write the charge nodes
-sepolicy: Allow batterysecret to swap the typec data role
-udfps: Use local HBM sysfs nodes of the display driver
+Merged the LineageOS 6.6 common kernel with November 2026 security patches (6.6.144)
+KernelSU Next now works with the official KernelSU, BakaSU and SukiSU managers
+Touchscreen: Added a charger noise mode, fixed gestures and improved touch response
+Display: Added 30 Hz AOD idle and synced the panel init with HyperOS 3.0.4.0
+Added Pixel Even Dimmer
+Auto brightness now corrects for screen light reaching the under-display light sensor
+Updated HDR10+ from HyperOS 3.0.4.0 and added hardware SDR dimming for Ultra HDR
+Enabled LiveDisplay picture adjustment
+Improved 120 Hz scrolling smoothness
+Dolby Vision now uses the marble stock decoders and supports 4K60 HEVC playback
+Dolby Atmos: Fixed 15-band presets, preset import/export and AutoEQ
+Dolby Atmos: Settings are now saved per output device
+Hotspot can now run on 2.4 GHz and 5 GHz at the same time
+Added Dual-STA Wi-Fi support
+Aligned the GPS configs with stock
+Added 3 fast charging speeds
+Improved vibration effects and fixed the stock haptic mappings
+Fixed sensor stability
 
 Notable ROM changes:
 ==============================
-AppDataBackup: Adapt Material 3 Expressive UI and animations
-DisplayDeviceConfig: Load light debounces from config.xml without a ddc
-Don't show serial number in recovery
-Evolver: Add Dynamic Island features
-Evolver: Add dynamic island X/Y offset preferences
-Evolver: Add glass and tinted shade color styles
-Evolver: Allow disabling clipboard overlay
-Evolver: DynamicIsland: Add a charging chip toggle
-Evolver: DynamicIsland: Add a switch for calls
-Evolver: DynamicIsland: Add popup menu bg style
-Evolver: DynamicIsland: Add switches for system events
-Evolver: DynamicIsland: Allow adjust height and width
-Evolver: Fix QS header image settings
-Evolver: Fix preview of OOS clock 2
-Evolver: Implement 3D Spatial Effect for Depth Wallpaper
-Evolver: PIF/TrickyStore: per-device initial SDK, wipe prompt after keybox import
-Evolver: QS: Show the ColorOS options for the ColorOS panel style
-Evolver: TrickyStore: Accept JSON and check keys in patch levels
-Evolver: TrickyStore: Add Deselect unnecessary to the app picker
-Evolver: TrickyStore: Show what a patch date template resolves to
-Evolver: TrickyStore: Use the framework keybox and patch validators
-Evolver: fonts: Install custom fonts with FontManager#installCustomFont
-Evolver: quicksettings: add ColorOS to QS panel style
-Evolver: spoofing: Validate imports and fix TrickyStore target counts
-Harden LineageHardwareManager against HAL errors
-Keep the Sensors permission for custom sensors without a permission
-LineageParts: Add a cycle ringer mode button action
-LineageParts: Use the configured assist short/long press action
-LiveDisplay: Don't let HAL failures crash system_server
-OmniStyle: Drop online mode and revamp header picker in Material 3
-OmniStyle: Open header browser on pack passed by Settings
-OmniStyle: Remove picasso lib
-OmniStyle: Remove unused wallpaper cropper
-Settings: Fix per-SIM ringtone availability with eSIM / empty slots
-SystemUI: Add glass and tinted shade color styles
-SystemUI: Allow disabling HWC screen decoration per device
-SystemUI: DynamicBar: Fix media notification overlap in split keyguard screen
-SystemUI: DynamicBar: Fix notification text extras
-SystemUI: Fix and harden QS header image providers
-SystemUI: Implement double tap to sleep for Pixel Launcher
-SystemUI: Keyguard: Rebuild weather sections when weather source changes
-SystemUI: Lockscreen: keep Now Playing above the indication area
-SystemUI: Remove dead code for data roaming and 4G icon
-SystemUI: ShadeHeader: Update the network traffic color with the theme
-SystemUI: dt2s: Only handle focused Pixel Launcher home and skip widget areas
-SystemUI: dt2s: ignore touches on windows drawn over the launcher
-SystemUI: fix dt2s on App Drawer Search Bar
-SystemUIGoogle: ambientmusic: nonpixel: don't auto-listen in on-demand mode
-Telecomm: Phone ringtone setting for Multi SIM device
-WapPush: validate WSP header length before allocation
-add missing flag check for AppFunctionAccess safety source
-am: Skip zram writeback for processes gone since their compaction
-base: Kill SystemUI from system_server on restart and coalesce requests
-delay activation of Allow button(s) in runtime permission dialog
-disable CLOSE_QUIC_CONNECTION power optimization that bypasses VPN
-don't enable the "send DHCP hostname" option by default
-core: Update shade panel colors
-core: spoof: Port TrickyStore, PIF and canary fetch fixes
-core: trickystore: Add MODULE_HASH support for KeyMint v4+ attestation
-core: trickystore: Align attestation version with KeyMint HAL
-core: trickystore: Fix certificate post-processing warning
-extras: Drop SansSerifPro Font
-extras: Remove google sans flex font package which is default
-extras: Unify nothingdot font overlays
-fastbootd: Always return false for GetDeviceLockStatus()
-fix DNS leak in VPN lockdown mode when VPN is down
-fix multi-user handling bug in WifiService package state listener
-init: Check before assuming property set is successful
-make persist.adb.tls_server.enable system property non-persistent
-sepolicy: Allow the updater to publish its status to SystemUpdateManager
-sepolicy: label protected_{fifos,regular} as proc_security
-spoof: Don't auto-target new apps while TrickyStore is off
-trickystore: Add a list of packages that don't need targeting
-trickystore: Expose keybox and patch level validators
-trickystore: Fix patch level template and date handling
-trickystore: Harden keybox parsing
-trickystore: Keep the loaded keyboxes when none is usable
-tuner: Refresh status bar icons and apply theme tint
-wm: ActivityTaskSupervisor: don't start a detached activity in realStart
+Added the MyUI, Harmony and One UI quick settings panel styles
+Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
+ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
+Added dual shade, with headers for each side and tapping the header chips to switch sides
+Added a shade blur switch and a shade layout setting
+Added media seek bar styles with a picker and live preview
+Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
+Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
+Liquid Glass: Improved readability in the light theme
+Dynamic Island: Reworked the popups, card stack, call card and media card
+Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
+Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
+All lyrics features now share one lyrics lookup
+OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
+Lock screen: Selected clock styles now stay selected after updates, and the Text clock was removed
+Added SIM PIN scramble layout
+Added Blackhole screen off animation
+Extended volume steps to ring and notifications
+Added open app, power menu, Circle to Search and silence call key actions
+Fixed network traffic not showing with auto-hide
+Fixed the cutout battery progress charging pulse burning CPU
+Fixed shade blur jank and notification blur trails
+Fixed shader cache loss on reload, with more stability fixes
+Merged December 2026 security patches

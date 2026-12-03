@@ -1,0 +1,27 @@
+{
+  "response": [
+    {
+      "maintainer": "Yogratdesuyo",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "Redmi Note 11",
+      "filename": "EvolutionX-17.0-20261130-spes-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/spes/17/EvolutionX-17.0-20261130-spes-12.4-Official.zip/download",
+      "timestamp": 1796009763,
+      "md5": "5e499b1dbe3c2473dd538af94f3d27fa",
+      "sha256": "fd0ab292eccee00e763600ede6c0594e5336205148fc73eee43a90d987c4b4c6",
+      "size": 2616990459,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/evolutionx-official-yogratbuilds-spes-spesn.4756101/",
+      "firmware": "",
+      "paypal": "",
+      "github": "Yograt",
+      "initial_installation_images": [
+        "boot",
+        "vendor_boot"
+      ],
+      "extra_images": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "response": [
+    {
+      "maintainer": "hiroshi. (Superuser)",
+      "currently_maintained": true,
+      "oem": "Nothing",
+      "device": "Phone (3a) / (3a) Pro",
+      "filename": "EvolutionX-17.0-20261122-Asteroids-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/Asteroids/17/EvolutionX-17.0-20261122-Asteroids-12.4-Official.zip/download",
+      "timestamp": 1795329288,
+      "md5": "d7d8c80e923d717715f9aafc7ef4cfb3",
+      "sha256": "493af666b11bf3e27d27a4760683f855340608b4be65b7cf8279d1780b3d13d3",
+      "size": 3552817213,
+      "version": "12.4",
+      "buildtype": "userdebug",
+      "forum": "",
+      "firmware": "",
+      "paypal": "https://paypal.me/zerotohiro",
+      "github": "joshuah345",
+      "initial_installation_images": [
+        "recovery"
+      ],
+      "extra_images": [
+        "super_empty"
+      ]
+    }
+  ]
+}
