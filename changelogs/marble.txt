@@ -30,6 +30,7 @@ Aligned the GPS configs with stock
 Added 3 fast charging speeds
 Improved vibration effects and fixed the stock haptic mappings
 Fixed sensor stability
+Fix Netflix L1 support
 
 Notable ROM changes:
 ==============================
